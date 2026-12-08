@@ -1,0 +1,255 @@
+<mxfile host="Electron">
+  <diagram name="Diagrama de Activitate" id="ActDiag_AplicatieTrenuri_01">
+    <mxGraphModel dx="2715" dy="1352" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1240" pageHeight="1220" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="act-title" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=16;" value="&lt;b&gt;Diagrama de activitate — Căutare cursă, cumpărare și anulare bilet&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="800" x="220" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-client" parent="1" style="swimlane;startSize=36;horizontal=1;strokeWidth=1.5;fontSize=13;collapsible=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;Client&lt;/b&gt;" vertex="1">
+          <mxGeometry height="1145" width="360" x="30" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-sistem" parent="1" style="swimlane;startSize=36;horizontal=1;strokeWidth=1.5;fontSize=13;collapsible=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;Sistem (Aplicație)&lt;/b&gt;" vertex="1">
+          <mxGeometry height="1145" width="460" x="390" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="lane-bd" parent="1" style="swimlane;startSize=36;horizontal=1;strokeWidth=1.5;fontSize=13;collapsible=0;whiteSpace=wrap;html=1;" value="&lt;b&gt;Baza de date&lt;/b&gt;" vertex="1">
+          <mxGeometry height="1145" width="360" x="850" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="a-start" parent="1" style="ellipse;html=1;shape=startState;" value="" vertex="1">
+          <mxGeometry height="28" width="28" x="196" y="102" as="geometry" />
+        </mxCell>
+        <mxCell id="a-auth" parent="1" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;strokeWidth=1.4;fontSize=12;" value="Autentificare (email, parolă)" vertex="1">
+          <mxGeometry height="42" width="200" x="110" y="156" as="geometry" />
+        </mxCell>
+        <mxCell id="a-val-auth" parent="1" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;strokeWidth=1.4;fontSize=12;" value="Validează credențiale" vertex="1">
+          <mxGeometry height="42" width="200" x="520" y="156" as="geometry" />
+        </mxCell>
+        <mxCell id="d-auth" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=1.4;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="600" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="a-cauta" parent="1" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;strokeWidth=1.4;fontSize=12;" value="Introduce stație urcare,&lt;br&gt;stație coborâre și dată" vertex="1">
+          <mxGeometry height="46" width="240" x="90" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="a-query-curse" parent="1" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;strokeWidth=1.4;fontSize=11;" value="Interoghează rute active, opriri,&lt;br&gt;curse neanulate și predicții aglomerare" vertex="1">
+          <mxGeometry height="46" width="290" x="885" y="290" as="geometry" />
+        </mxCell>
+        <mxCell id="d-curse" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=1.4;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="600" y="358" as="geometry" />
+        </mxCell>
+        <mxCell id="a-afis-curse" parent="1" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;strokeWidth=1.4;fontSize=12;" value="Afișează curse disponibile,&lt;br&gt;orar și nivel aglomerare" vertex="1">
+          <mxGeometry height="44" width="240" x="500" y="428" as="geometry" />
+        </mxCell>
+        <mxCell id="a-sel-loc" parent="1" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;strokeWidth=1.4;fontSize=12;" value="Selectează cursă și loc dorit" vertex="1">
+          <mxGeometry height="44" width="220" x="100" y="428" as="geometry" />
+        </mxCell>
+        <mxCell id="a-verif-loc" parent="1" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;strokeWidth=1.4;fontSize=11;" value="Verifică disponibilitate loc pe segment&lt;br&gt;(fără suprapunere de segmente)" vertex="1">
+          <mxGeometry height="48" width="290" x="885" y="496" as="geometry" />
+        </mxCell>
+        <mxCell id="d-loc" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=1.4;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="600" y="564" as="geometry" />
+        </mxCell>
+        <mxCell id="d-red" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=1.4;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="190" y="630" as="geometry" />
+        </mxCell>
+        <mxCell id="a-sel-red" parent="1" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;strokeWidth=1.4;fontSize=11;" value="Selectează tip reducere&lt;br&gt;(Elev / Student / Pensionar)" vertex="1">
+          <mxGeometry height="44" width="250" x="85" y="706" as="geometry" />
+        </mxCell>
+        <mxCell id="a-calc-pret" parent="1" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;strokeWidth=1.4;fontSize=11;" value="Calculează preț final&lt;br&gt;(distanță, tip tren, clasă, reducere)" vertex="1">
+          <mxGeometry height="48" width="280" x="480" y="704" as="geometry" />
+        </mxCell>
+        <mxCell id="a-conf-cump" parent="1" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;strokeWidth=1.4;fontSize=12;" value="Confirmă cumpărarea biletului" vertex="1">
+          <mxGeometry height="42" width="220" x="100" y="778" as="geometry" />
+        </mxCell>
+        <mxCell id="bar-fork" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="6" width="560" x="530" y="852" as="geometry" />
+        </mxCell>
+        <mxCell id="a-emite" parent="1" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;strokeWidth=1.4;fontSize=11;" value="Emite bilet și pregătește&lt;br&gt;confirmarea de cumpărare" vertex="1">
+          <mxGeometry height="48" width="235" x="455" y="886" as="geometry" />
+        </mxCell>
+        <mxCell id="obj-bilet" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.3;fontSize=11;" value="&lt;u&gt;:Bilet&lt;/u&gt;&lt;br&gt;[valid]" vertex="1">
+          <mxGeometry height="38" width="90" x="735" y="891" as="geometry" />
+        </mxCell>
+        <mxCell id="a-save-bd" parent="1" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;strokeWidth=1.4;fontSize=11;" value="Salvează bilet (status = &quot;valid&quot;)&lt;br&gt;și actualizează predicția de aglomerare" vertex="1">
+          <mxGeometry height="48" width="290" x="885" y="886" as="geometry" />
+        </mxCell>
+        <mxCell id="bar-join" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="6" width="560" x="530" y="962" as="geometry" />
+        </mxCell>
+        <mxCell id="a-viz-bilet" parent="1" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;strokeWidth=1.4;fontSize=12;" value="Vizualizează biletul cumpărat" vertex="1">
+          <mxGeometry height="42" width="220" x="100" y="990" as="geometry" />
+        </mxCell>
+        <mxCell id="d-anulare" parent="1" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=1.4;" value="" vertex="1">
+          <mxGeometry height="40" width="40" x="190" y="1056" as="geometry" />
+        </mxCell>
+        <mxCell id="a-val-anul" parent="1" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;strokeWidth=1.4;fontSize=11;" value="Validează condiții anulare&lt;br&gt;(timpCurent &amp;lt; oraPlecare)" vertex="1">
+          <mxGeometry height="44" width="215" x="505" y="1054" as="geometry" />
+        </mxCell>
+        <mxCell id="a-bd-anul" parent="1" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;strokeWidth=1.4;fontSize=11;" value="Actualizează status_bilet = &quot;anulat&quot;&lt;br&gt;și eliberează segmentul locului" vertex="1">
+          <mxGeometry height="48" width="290" x="885" y="1052" as="geometry" />
+        </mxCell>
+        <mxCell id="a-conf-anul" parent="1" style="rounded=1;arcSize=50;whiteSpace=wrap;html=1;strokeWidth=1.4;fontSize=11;" value="Confirmă anularea biletului&lt;br&gt;(păstrat în istoric)" vertex="1">
+          <mxGeometry height="44" width="225" x="500" y="1136" as="geometry" />
+        </mxCell>
+        <mxCell id="a-end" parent="1" style="ellipse;html=1;shape=endState;" value="" vertex="1">
+          <mxGeometry height="28" width="28" x="196" y="1144" as="geometry" />
+        </mxCell>
+        <mxCell id="t1" edge="1" parent="1" source="a-start" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="a-auth" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t2" edge="1" parent="1" source="a-auth" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="a-val-auth" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t3" edge="1" parent="1" source="a-val-auth" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="d-auth" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t-auth-no" edge="1" parent="1" source="d-auth" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.3;fontColor=#B91C1C;fontSize=11;labelBackgroundColor=#F8FAFC;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="a-auth" value="[date invalide]">
+          <mxGeometry relative="1" x="-0.55" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="65" y="240" />
+              <mxPoint x="65" y="177" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t-auth-ok" edge="1" parent="1" source="d-auth" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.4;fontColor=#0F172A;fontSize=11;labelBackgroundColor=#F8FAFC;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="a-cauta" value="[autentificat]">
+          <mxGeometry relative="1" x="-0.25" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="620" y="274" />
+              <mxPoint x="210" y="274" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t4" edge="1" parent="1" source="a-cauta" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="a-query-curse" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t5" edge="1" parent="1" source="a-query-curse" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="d-curse" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1030" y="378" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t-curse-no" edge="1" parent="1" source="d-curse" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.3;fontColor=#B91C1C;fontSize=11;labelBackgroundColor=#F8FAFC;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="a-cauta" value="[nu există curse]">
+          <mxGeometry relative="1" x="-0.28" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="210" y="378" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t-curse-ok" edge="1" parent="1" source="d-curse" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.4;fontColor=#0F172A;fontSize=11;labelBackgroundColor=#F8FAFC;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="a-afis-curse" value="[există curse]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t6" edge="1" parent="1" source="a-afis-curse" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.4;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="a-sel-loc" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t7" edge="1" parent="1" source="a-sel-loc" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.4;exitX=0.72;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="a-verif-loc" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="258" y="520" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t8" edge="1" parent="1" source="a-verif-loc" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="d-loc" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1030" y="584" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t-loc-no" edge="1" parent="1" source="d-loc" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.3;fontColor=#B91C1C;fontSize=11;labelBackgroundColor=#F8FAFC;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" target="a-sel-loc" value="[loc ocupat]">
+          <mxGeometry relative="1" x="-0.4" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="155" y="584" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t-loc-ok" edge="1" parent="1" source="d-loc" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.4;fontColor=#0F172A;fontSize=11;labelBackgroundColor=#F8FAFC;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="d-red" value="[loc liber]">
+          <mxGeometry relative="1" x="-0.3" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="620" y="616" />
+              <mxPoint x="210" y="616" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t-red-yes" edge="1" parent="1" source="d-red" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.4;fontColor=#0F172A;fontSize=11;labelBackgroundColor=#EFF6FF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="a-sel-red" value="[aplică reducere]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t-red-no" edge="1" parent="1" source="d-red" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.4;fontColor=#0F172A;fontSize=11;labelBackgroundColor=#F8FAFC;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="a-calc-pret" value="[fără reducere]">
+          <mxGeometry relative="1" x="-0.15" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="620" y="650" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t9" edge="1" parent="1" source="a-sel-red" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="a-calc-pret" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t10" edge="1" parent="1" source="a-calc-pret" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="a-conf-cump" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="620" y="799" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t11" edge="1" parent="1" source="a-conf-cump" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.46;entryY=0;entryDx=0;entryDy=0;" target="bar-fork" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="210" y="836" />
+              <mxPoint x="788" y="836" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t-fork-1" edge="1" parent="1" source="bar-fork" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.4;exitX=0.08;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="a-emite" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t-fork-2" edge="1" parent="1" source="bar-fork" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.4;exitX=0.89;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="a-save-bd" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t-obj-flow" edge="1" parent="1" source="a-emite" style="endArrow=open;endSize=10;dashed=1;html=1;rounded=0;strokeWidth=1.3;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="obj-bilet" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t-join-1" edge="1" parent="1" source="a-emite" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.08;entryY=0;entryDx=0;entryDy=0;" target="bar-join" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t-join-2" edge="1" parent="1" source="a-save-bd" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.89;entryY=0;entryDx=0;entryDy=0;" target="bar-join" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t12" edge="1" parent="1" source="bar-join" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.4;exitX=0.46;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="a-viz-bilet" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="788" y="1011" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t13" edge="1" parent="1" source="a-viz-bilet" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="d-anulare" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t-anul-no" edge="1" parent="1" source="d-anulare" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.4;fontColor=#0F172A;fontSize=11;labelBackgroundColor=#EFF6FF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="a-end" value="[nu anulează]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t-anul-yes" edge="1" parent="1" source="d-anulare" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.4;fontColor=#B91C1C;fontSize=11;labelBackgroundColor=#F8FAFC;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="a-val-anul" value="[solicită anulare]">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t14" edge="1" parent="1" source="a-val-anul" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="a-bd-anul" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t15" edge="1" parent="1" source="a-bd-anul" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="a-conf-anul" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1030" y="1158" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t16" edge="1" parent="1" source="a-conf-anul" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.4;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="a-end" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

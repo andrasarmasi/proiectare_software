@@ -1,0 +1,150 @@
+<mxfile host="Electron">
+  <diagram name="Diagrama de Stare - Bilet" id="jdUUqyzqwb_TGbxwiYDT">
+    <mxGraphModel dx="1576" dy="793" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="560" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="st-start" parent="1" style="ellipse;html=1;shape=startState;" value="" vertex="1">
+          <mxGeometry height="28" width="28" x="30" y="266" as="geometry" />
+        </mxCell>
+        <mxCell id="st-config" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeWidth=1.5;fontSize=12;verticalAlign=middle;spacingLeft=6;spacingRight=6;" value="&lt;b&gt;InConfigurare&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="200" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="st-plata" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeWidth=1.5;fontSize=12;verticalAlign=middle;spacingLeft=6;spacingRight=6;" value="&lt;b&gt;InAsteptarePlata&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="200" x="560" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="st-expirat" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeWidth=1.5;fontSize=12;verticalAlign=middle;spacingLeft=6;spacingRight=6;" value="&lt;b&gt;Expirat&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="200" x="560" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="st-valid" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeWidth=1.5;fontSize=12;verticalAlign=middle;spacingLeft=6;spacingRight=6;" value="&lt;b&gt;Valid&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="920" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="st-anulat" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeWidth=1.5;fontSize=12;verticalAlign=middle;spacingLeft=6;spacingRight=6;" value="&lt;b&gt;Anulat&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="1300" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="st-calatorie" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeWidth=1.5;fontSize=12;verticalAlign=middle;spacingLeft=6;spacingRight=6;" value="&lt;b&gt;InCalatorie&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="1300" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="st-utilizat" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeWidth=1.5;fontSize=12;verticalAlign=middle;spacingLeft=6;spacingRight=6;" value="&lt;b&gt;Utilizat&lt;/b&gt;" vertex="1">
+          <mxGeometry height="60" width="180" x="1300" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="st-end-renunta" parent="1" style="ellipse;html=1;shape=endState;" value="" vertex="1">
+          <mxGeometry height="28" width="28" x="100" y="456" as="geometry" />
+        </mxCell>
+        <mxCell id="st-end-expirat" parent="1" style="ellipse;html=1;shape=endState;" value="" vertex="1">
+          <mxGeometry height="28" width="28" x="820" y="456" as="geometry" />
+        </mxCell>
+        <mxCell id="st-end-anulat" parent="1" style="ellipse;html=1;shape=endState;" value="" vertex="1">
+          <mxGeometry height="28" width="28" x="1530" y="96" as="geometry" />
+        </mxCell>
+        <mxCell id="st-end-utilizat" parent="1" style="ellipse;html=1;shape=endState;" value="" vertex="1">
+          <mxGeometry height="28" width="28" x="1530" y="456" as="geometry" />
+        </mxCell>
+        <mxCell id="tr-start-cfg" edge="1" parent="1" source="st-start" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="st-config" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl-start-cfg" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=11;" value="selecteazaCursa(idCursa, urcare, coborare)" vertex="1">
+          <mxGeometry height="36" width="140" x="58" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="tr-cfg-red" edge="1" parent="1" source="st-config" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.4;exitX=0.3;exitY=0;exitDx=0;exitDy=0;entryX=0.7;entryY=0;entryDx=0;entryDy=0;" target="st-config" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="254" y="195" />
+              <mxPoint x="326" y="195" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl-cfg-red" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=11;" value="aplicaReducere(idReducere) / calculeazaPret()" vertex="1">
+          <mxGeometry height="28" width="250" x="165" y="162" as="geometry" />
+        </mxCell>
+        <mxCell id="tr-cfg-ocupat" edge="1" parent="1" source="st-config" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.4;exitX=0.7;exitY=1;exitDx=0;exitDy=0;entryX=0.35;entryY=1;entryDx=0;entryDy=0;" target="st-config" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="326" y="365" />
+              <mxPoint x="263" y="365" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl-cfg-ocupat" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=11;" value="cumparaBilet(idLoc) [locul este ocupat]&lt;br&gt;/ afiseazaEroare()" vertex="1">
+          <mxGeometry height="36" width="230" x="230" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="tr-cfg-renunta" edge="1" parent="1" source="st-config" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.4;exitX=0.12;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="st-end-renunta" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="222" y="470" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl-cfg-renunta" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=11;" value="renunta()" vertex="1">
+          <mxGeometry height="24" width="80" x="130" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="tr-cfg-plata" edge="1" parent="1" source="st-config" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.5;exitX=1;exitY=0.3;exitDx=0;exitDy=0;entryX=0;entryY=0.3;entryDx=0;entryDy=0;" target="st-plata" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl-cfg-plata" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=11;" value="cumparaBilet(idLoc) [locul este liber]&lt;br&gt;/ rezervaLoc()" vertex="1">
+          <mxGeometry height="40" width="180" x="380" y="222" as="geometry" />
+        </mxCell>
+        <mxCell id="tr-plata-cfg" edge="1" parent="1" source="st-plata" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.4;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" target="st-config" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl-plata-cfg" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=11;" value="plataRespinsa()&lt;br&gt;/ afiseazaEroare()" vertex="1">
+          <mxGeometry height="36" width="160" x="390" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="tr-plata-expirat" edge="1" parent="1" source="st-plata" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.4;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="st-expirat" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl-plata-expirat" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;" value="[timpRezervare &amp;gt; 10 min]&lt;br&gt;/ elibereazaLoc()" vertex="1">
+          <mxGeometry height="36" width="200" x="668" y="355" as="geometry" />
+        </mxCell>
+        <mxCell id="tr-expirat-end" edge="1" parent="1" source="st-expirat" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="st-end-expirat" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tr-plata-valid" edge="1" parent="1" source="st-plata" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="st-valid" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl-plata-valid" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=11;" value="confirmaPlata()&lt;br&gt;/ pretPlatit := calculeazaPret()" vertex="1">
+          <mxGeometry height="40" width="160" x="760" y="236" as="geometry" />
+        </mxCell>
+        <mxCell id="tr-valid-anulat-client" edge="1" parent="1" source="st-valid" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.5;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" target="st-anulat" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1010" y="95" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl-valid-anulat-client" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="anuleazaBilet() [timpCurent &amp;lt; oraPlecare]&lt;br&gt;/ elibereazaSegmentLoc()" vertex="1">
+          <mxGeometry height="38" width="290" x="1010" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="tr-valid-anulat-cursa" edge="1" parent="1" source="st-valid" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.4;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" target="st-anulat" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1180" y="265" />
+              <mxPoint x="1180" y="125" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lbl-valid-anulat-cursa" parent="1" style="text;html=1;whiteSpace=wrap;align=right;verticalAlign=middle;fontSize=10;" value="anulareCursa()&lt;br&gt;[cursa.status == &quot;anulata&quot;]&lt;br&gt;/ elibereazaSegmentLoc()" vertex="1">
+          <mxGeometry height="50" width="155" x="1020" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="tr-anulat-end" edge="1" parent="1" source="st-anulat" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="st-end-anulat" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="tr-valid-calatorie" edge="1" parent="1" source="st-valid" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.5;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" target="st-calatorie" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl-valid-calatorie" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=11;" value="controleazaBilet()&lt;br&gt;[timpCurent ≥ oraPlecare]" vertex="1">
+          <mxGeometry height="38" width="180" x="1110" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="tr-calatorie-utilizat" edge="1" parent="1" source="st-calatorie" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="st-utilizat" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lbl-calatorie-utilizat" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;" value="[timpCurent &amp;gt; oraSosire]" vertex="1">
+          <mxGeometry height="26" width="170" x="1398" y="362" as="geometry" />
+        </mxCell>
+        <mxCell id="tr-utilizat-end" edge="1" parent="1" source="st-utilizat" style="endArrow=open;endSize=10;html=1;rounded=0;strokeWidth=1.5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="st-end-utilizat" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

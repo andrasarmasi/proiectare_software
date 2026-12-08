@@ -1,0 +1,342 @@
+<mxfile host="Electron">
+  <diagram name="Diagrama Claselor" id="pffDOzigdmpPVpsFPGQj">
+    <mxGraphModel dx="2153" dy="1072" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1180" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="cls-title" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=16;" value="&lt;b&gt;Diagrama claselor — Aplicație pentru cumpărarea biletelor feroviare&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="700" x="350" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-utilizator" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fontSize=12;" value="&lt;i&gt;Utilizator&lt;/i&gt;" vertex="1">
+          <mxGeometry height="136" width="270" x="490" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-utilizator-attr" parent="cls-utilizator" style="text;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="#nume: string&lt;br&gt;#prenume: string&lt;br&gt;#email: string&lt;br&gt;#parolaHash: string" vertex="1">
+          <mxGeometry height="72" width="270" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-utilizator-sep" parent="cls-utilizator" style="line;strokeWidth=1;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+          <mxGeometry height="6" width="270" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-utilizator-ops" parent="cls-utilizator" style="text;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=3;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+autentificare(email: string, parola: string): boolean" vertex="1">
+          <mxGeometry height="30" width="270" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-client" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fontSize=12;" value="Client" vertex="1">
+          <mxGeometry height="154" width="320" x="210" y="240" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-client-attr" parent="cls-client" style="text;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="-nrTelefon: string" vertex="1">
+          <mxGeometry height="28" width="320" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-client-sep" parent="cls-client" style="line;strokeWidth=1;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+          <mxGeometry height="6" width="320" y="56" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-client-ops" parent="cls-client" style="text;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+cautaCurse(urcare: Statie, coborare: Statie, data: date): List&amp;lt;Cursa&amp;gt;&lt;br&gt;+cumparaBilet(cursa: Cursa, loc: Loc, red: Reducere): Bilet&lt;br&gt;+anuleazaBilet(bilet: Bilet): void&lt;br&gt;+vizualizeazaIstoric(): List&amp;lt;Bilet&amp;gt;" vertex="1">
+          <mxGeometry height="92" width="320" y="62" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-admin" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fontSize=12;" value="Administrator" vertex="1">
+          <mxGeometry height="190" width="300" x="595" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-admin-attr" parent="cls-admin" style="text;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="" vertex="1">
+          <mxGeometry height="16" width="300" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-admin-sep" parent="cls-admin" style="line;strokeWidth=1;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+          <mxGeometry height="6" width="300" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-admin-ops" parent="cls-admin" style="text;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+creeazaCursa(ruta: Ruta, tren: Tren, data: date, ora: time): Cursa&lt;br&gt;+actualizeazaCursa(cursa: Cursa, status: string, intarziere: int): void&lt;br&gt;+gestioneazaRuteSiOpriri(): void&lt;br&gt;+gestioneazaStatii(): void&lt;br&gt;+gestioneazaTrenuriSiVagoane(): void&lt;br&gt;+gestioneazaTipuriTren(): void&lt;br&gt;+gestioneazaReduceri(): void" vertex="1">
+          <mxGeometry height="140" width="300" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-tiptren" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fontSize=12;" value="TipTren" vertex="1">
+          <mxGeometry height="106" width="220" x="1120" y="255" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-tiptren-attr" parent="cls-tiptren" style="text;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="-denumire: string&lt;br&gt;-coeficientPret: double" vertex="1">
+          <mxGeometry height="42" width="220" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-tiptren-sep" parent="cls-tiptren" style="line;strokeWidth=1;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+          <mxGeometry height="6" width="220" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-tiptren-ops" parent="cls-tiptren" style="text;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=3;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+getCoeficientPret(): double" vertex="1">
+          <mxGeometry height="30" width="220" y="76" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-reducere" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fontSize=12;" value="Reducere" vertex="1">
+          <mxGeometry height="122" width="210" x="22" y="497" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-reducere-attr" parent="cls-reducere" style="text;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="-denumire: string&lt;br&gt;-procent: double" vertex="1">
+          <mxGeometry height="44" width="210" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-reducere-sep" parent="cls-reducere" style="line;strokeWidth=1;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+          <mxGeometry height="6" width="210" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-reducere-ops" parent="cls-reducere" style="text;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=3;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+aplicaReducere(pretBaza: double): double" vertex="1">
+          <mxGeometry height="44" width="210" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-bilet" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fontSize=12;" value="Bilet" vertex="1">
+          <mxGeometry height="146" width="225" x="290" y="485" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-bilet-attr" parent="cls-bilet" style="text;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="-pretPlatit: double&lt;br&gt;-statusBilet: string = &quot;valid&quot;&lt;br&gt;-dataCumpararii: DateTime" vertex="1">
+          <mxGeometry height="62" width="225" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-bilet-sep" parent="cls-bilet" style="line;strokeWidth=1;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+          <mxGeometry height="6" width="225" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-bilet-ops" parent="cls-bilet" style="text;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+calculeazaPret(): double&lt;br&gt;+anuleazaBilet(): void" vertex="1">
+          <mxGeometry height="50" width="225" y="96" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-cursa" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fontSize=12;" value="Cursa" vertex="1">
+          <mxGeometry height="190" width="275" x="600" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-cursa-attr" parent="cls-cursa" style="text;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="-dataCursa: date&lt;br&gt;-oraPlecare: time&lt;br&gt;-status: string = &quot;la timp&quot;&lt;br&gt;-intarziereMinute: int = 0" vertex="1">
+          <mxGeometry height="72" width="275" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-cursa-sep" parent="cls-cursa" style="line;strokeWidth=1;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+          <mxGeometry height="6" width="275" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-cursa-ops" parent="cls-cursa" style="text;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+getOrar(): List&amp;lt;Oprire&amp;gt;&lt;br&gt;+getLocuriLibere(urcare: Statie, coborare: Statie): List&amp;lt;Loc&amp;gt;&lt;br&gt;+actualizeazaIntarziere(minute: int): void&lt;br&gt;+anuleazaCursa(): void" vertex="1">
+          <mxGeometry height="84" width="275" y="106" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-tren" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fontSize=12;" value="Tren" vertex="1">
+          <mxGeometry height="126" width="220" x="1120" y="505" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-tren-attr" parent="cls-tren" style="text;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="-nume: string&lt;br&gt;-activ: boolean = true" vertex="1">
+          <mxGeometry height="44" width="220" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-tren-sep" parent="cls-tren" style="line;strokeWidth=1;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+          <mxGeometry height="6" width="220" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-tren-ops" parent="cls-tren" style="text;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+getVagoane(): List&amp;lt;Vagon&amp;gt;&lt;br&gt;+dezactiveaza(): void" vertex="1">
+          <mxGeometry height="48" width="220" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-ruta" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fontSize=12;" value="Ruta" vertex="1">
+          <mxGeometry height="142" width="245" x="600" y="725" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-ruta-attr" parent="cls-ruta" style="text;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="-denumire: string&lt;br&gt;-activ: boolean = true" vertex="1">
+          <mxGeometry height="42" width="245" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-ruta-sep" parent="cls-ruta" style="line;strokeWidth=1;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+          <mxGeometry height="6" width="245" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-ruta-ops" parent="cls-ruta" style="text;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+getOpriri(): List&amp;lt;Oprire&amp;gt;&lt;br&gt;+getDistanta(urcare: Statie, coborare: Statie): double&lt;br&gt;+dezactiveaza(): void" vertex="1">
+          <mxGeometry height="66" width="245" y="76" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-predictie" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fontSize=12;" value="PredictieAglomerare" vertex="1">
+          <mxGeometry height="142" width="205" x="880" y="725" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-predictie-attr" parent="cls-predictie" style="text;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="-gradOcupareEstimat: double&lt;br&gt;-nivelAglomerare: string&lt;br&gt;-dataPredictie: DateTime" vertex="1">
+          <mxGeometry height="60" width="205" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-predictie-sep" parent="cls-predictie" style="line;strokeWidth=1;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+          <mxGeometry height="6" width="205" y="88" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-predictie-ops" parent="cls-predictie" style="text;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+getNivelAglomerare(): string&lt;br&gt;+recalculeazaGradOcupare(): void" vertex="1">
+          <mxGeometry height="48" width="205" y="94" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-vagon" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fontSize=12;" value="Vagon" vertex="1">
+          <mxGeometry height="114" width="220" x="1120" y="725" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-vagon-attr" parent="cls-vagon" style="text;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="-nrVagon: int&lt;br&gt;-clasa: int" vertex="1">
+          <mxGeometry height="44" width="220" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-vagon-sep" parent="cls-vagon" style="line;strokeWidth=1;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+          <mxGeometry height="6" width="220" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-vagon-ops" parent="cls-vagon" style="text;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+getLocuri(): List&amp;lt;Loc&amp;gt;" vertex="1">
+          <mxGeometry height="36" width="220" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-statie" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fontSize=12;" value="Statie" vertex="1">
+          <mxGeometry height="156" width="225" x="290" y="928" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-statie-attr" parent="cls-statie" style="text;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="-nume: string&lt;br&gt;-oras: string&lt;br&gt;-judet: string&lt;br&gt;-activ: boolean = true" vertex="1">
+          <mxGeometry height="74" width="225" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-statie-sep" parent="cls-statie" style="line;strokeWidth=1;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+          <mxGeometry height="6" width="225" y="102" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-statie-ops" parent="cls-statie" style="text;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+esteActiva(): boolean&lt;br&gt;+dezactiveaza(): void" vertex="1">
+          <mxGeometry height="48" width="225" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-oprire" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fontSize=12;" value="Oprire" vertex="1">
+          <mxGeometry height="142" width="245" x="600" y="935" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-oprire-attr" parent="cls-oprire" style="text;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="-ordine: int&lt;br&gt;-oraSosire: time&lt;br&gt;-oraPlecare: time&lt;br&gt;-distanta: double" vertex="1">
+          <mxGeometry height="74" width="245" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-oprire-sep" parent="cls-oprire" style="line;strokeWidth=1;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+          <mxGeometry height="6" width="245" y="102" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-oprire-ops" parent="cls-oprire" style="text;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+getOrdine(): int" vertex="1">
+          <mxGeometry height="34" width="245" y="108" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-loc" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fontSize=12;" value="Loc" vertex="1">
+          <mxGeometry height="106" width="220" x="1120" y="945" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-loc-attr" parent="cls-loc" style="text;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="-nrLoc: int" vertex="1">
+          <mxGeometry height="30" width="220" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-loc-sep" parent="cls-loc" style="line;strokeWidth=1;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;" value="" vertex="1">
+          <mxGeometry height="6" width="220" y="58" as="geometry" />
+        </mxCell>
+        <mxCell id="cls-loc-ops" parent="cls-loc" style="text;align=left;verticalAlign=top;spacingLeft=6;spacingRight=6;spacingTop=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;fontSize=11;" value="+esteLiber(cursa: Cursa, u: Statie, c: Statie): boolean" vertex="1">
+          <mxGeometry height="42" width="220" y="64" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-gen-client" edge="1" parent="1" source="cls-client" style="endArrow=block;endSize=14;endFill=0;html=1;rounded=0;strokeWidth=1.4;exitX=0.6;exitY=0;exitDx=0;exitDy=0;entryX=0.25;entryY=1;entryDx=0;entryDy=0;" target="cls-utilizator" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="402" y="212" />
+              <mxPoint x="558" y="212" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel-gen-admin" edge="1" parent="1" source="cls-admin" style="endArrow=block;endSize=14;endFill=0;html=1;rounded=0;strokeWidth=1.4;exitX=0.45;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=1;entryDx=0;entryDy=0;" target="cls-utilizator" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="730" y="212" />
+              <mxPoint x="692" y="212" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="rel-client-bilet" edge="1" parent="1" source="cls-client" style="endArrow=none;html=1;rounded=0;strokeWidth=1.3;fontColor=#334155;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=0.58;exitY=1;exitDx=0;exitDy=0;entryX=0.47;entryY=0;entryDx=0;entryDy=0;" target="cls-bilet" value="cumpără">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m-cb-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry height="20" width="24" x="398" y="395" as="geometry" />
+        </mxCell>
+        <mxCell id="m-cb-n" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="0..*" vertex="1">
+          <mxGeometry height="20" width="32" x="398" y="462" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-red-bilet" edge="1" parent="1" source="cls-reducere" style="endArrow=none;html=1;rounded=0;strokeWidth=1.3;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="cls-bilet" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m-rb-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="0..1" vertex="1">
+          <mxGeometry height="20" width="30" x="232" y="534" as="geometry" />
+        </mxCell>
+        <mxCell id="m-rb-n" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="0..*" vertex="1">
+          <mxGeometry height="20" width="30" x="258" y="562" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-admin-cursa" edge="1" parent="1" source="cls-admin" style="endArrow=none;html=1;rounded=0;strokeWidth=1.3;fontColor=#334155;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=0.47;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="cls-cursa" value="creează">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m-ac-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry height="20" width="22" x="740" y="426" as="geometry" />
+        </mxCell>
+        <mxCell id="m-ac-n" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="0..*" vertex="1">
+          <mxGeometry height="20" width="32" x="740" y="454" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-bilet-cursa" edge="1" parent="1" source="cls-bilet" style="endArrow=none;html=1;rounded=0;strokeWidth=1.3;fontColor=#334155;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.45;entryDx=0;entryDy=0;" target="cls-cursa" value="pentru">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m-bc-n" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="0..*" vertex="1">
+          <mxGeometry height="20" width="30" x="518" y="534" as="geometry" />
+        </mxCell>
+        <mxCell id="m-bc-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry height="20" width="22" x="576" y="534" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-cursa-pred" edge="1" parent="1" source="cls-predictie" style="endArrow=diamondThin;endFill=1;endSize=16;html=1;rounded=0;strokeWidth=1.3;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=1;entryY=0.82;entryDx=0;entryDy=0;" target="cls-cursa" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="982" y="631" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-cp-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry height="20" width="22" x="880" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="m-cp-n" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="0..*" vertex="1">
+          <mxGeometry height="20" width="30" x="985" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-cursa-ruta" edge="1" parent="1" source="cls-cursa" style="endArrow=none;html=1;rounded=0;strokeWidth=1.3;fontColor=#334155;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=0.45;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="cls-ruta" value="parcurge">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m-cr-n" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="0..*" vertex="1">
+          <mxGeometry height="20" width="30" x="726" y="666" as="geometry" />
+        </mxCell>
+        <mxCell id="m-cr-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry height="20" width="22" x="726" y="704" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-ruta-oprire" edge="1" parent="1" source="cls-oprire" style="endArrow=diamondThin;endFill=1;endSize=16;html=1;rounded=0;strokeWidth=1.3;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="cls-ruta" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m-ro-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry height="20" width="22" x="728" y="870" as="geometry" />
+        </mxCell>
+        <mxCell id="m-ro-n" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="2..*" vertex="1">
+          <mxGeometry height="20" width="30" x="728" y="914" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-statie-oprire" edge="1" parent="1" source="cls-statie" style="endArrow=none;html=1;rounded=0;strokeWidth=1.3;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="cls-oprire" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m-so-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry height="20" width="22" x="518" y="984" as="geometry" />
+        </mxCell>
+        <mxCell id="m-so-n" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="0..*" vertex="1">
+          <mxGeometry height="20" width="30" x="568" y="984" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-bilet-urcare" edge="1" parent="1" source="cls-bilet" style="endArrow=none;html=1;rounded=0;strokeWidth=1.3;fontColor=#334155;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;" target="cls-statie" value="urcare">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m-bu-n" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="0..*" vertex="1">
+          <mxGeometry height="20" width="30" x="315" y="634" as="geometry" />
+        </mxCell>
+        <mxCell id="m-bu-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry height="20" width="22" x="322" y="912" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-bilet-coborare" edge="1" parent="1" source="cls-bilet" style="endArrow=none;html=1;rounded=0;strokeWidth=1.3;fontColor=#334155;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;" target="cls-statie" value="coborâre">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m-bco-n" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="0..*" vertex="1">
+          <mxGeometry height="20" width="30" x="462" y="634" as="geometry" />
+        </mxCell>
+        <mxCell id="m-bco-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry height="20" width="22" x="462" y="912" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-cursa-tren" edge="1" parent="1" source="cls-cursa" style="endArrow=none;html=1;rounded=0;strokeWidth=1.3;fontColor=#334155;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=1;exitY=0.45;exitDx=0;exitDy=0;entryX=0;entryY=0.45;entryDx=0;entryDy=0;" target="cls-tren" value="circulă">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m-ct-n" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="0..*" vertex="1">
+          <mxGeometry height="20" width="30" x="878" y="538" as="geometry" />
+        </mxCell>
+        <mxCell id="m-ct-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry height="20" width="22" x="1096" y="538" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-tiptren-tren" edge="1" parent="1" source="cls-tiptren" style="endArrow=none;html=1;rounded=0;strokeWidth=1.3;fontColor=#334155;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="cls-tren" value="clasifică">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m-tt-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry height="20" width="22" x="1234" y="365" as="geometry" />
+        </mxCell>
+        <mxCell id="m-tt-n" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="0..*" vertex="1">
+          <mxGeometry height="20" width="30" x="1234" y="482" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-tren-vagon" edge="1" parent="1" source="cls-vagon" style="endArrow=diamondThin;endFill=1;endSize=16;html=1;rounded=0;strokeWidth=1.3;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="cls-tren" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m-tv-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry height="20" width="22" x="1235" y="636" as="geometry" />
+        </mxCell>
+        <mxCell id="m-tv-n" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="1..*" vertex="1">
+          <mxGeometry height="20" width="30" x="1235" y="702" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-vagon-loc" edge="1" parent="1" source="cls-loc" style="endArrow=diamondThin;endFill=1;endSize=16;html=1;rounded=0;strokeWidth=1.3;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="cls-vagon" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="m-vl-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry height="20" width="22" x="1235" y="844" as="geometry" />
+        </mxCell>
+        <mxCell id="m-vl-n" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="1..*" vertex="1">
+          <mxGeometry height="20" width="30" x="1235" y="922" as="geometry" />
+        </mxCell>
+        <mxCell id="rel-bilet-loc" edge="1" parent="1" source="cls-bilet" style="endArrow=none;html=1;rounded=0;strokeWidth=1.3;fontColor=#334155;fontSize=11;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.88;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="cls-loc" value="ocupă">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="255" y="615" />
+              <mxPoint x="255" y="1125" />
+              <mxPoint x="1230" y="1125" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m-bl-n" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="0..*" vertex="1">
+          <mxGeometry height="20" width="30" x="257" y="594" as="geometry" />
+        </mxCell>
+        <mxCell id="m-bl-1" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=11;fontStyle=1;" value="1" vertex="1">
+          <mxGeometry height="20" width="22" x="1235" y="1055" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

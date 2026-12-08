@@ -1,0 +1,321 @@
+<mxfile host="Electron">
+  <diagram name="Diagrama de Colaborare (simplificata)" id="6GUK_snaTqrJBsIAIdb9">
+    <mxGraphModel dx="2153" dy="1072" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1980" pageHeight="1210" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="col-title" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=middle;fontSize=16;" value="&lt;b&gt;Diagrama de colaborare — Căutare cursă, verificare locuri libere, cumpărare și anulare bilet&lt;/b&gt;" vertex="1">
+          <mxGeometry height="30" width="1100" x="440" y="10" as="geometry" />
+        </mxCell>
+        <mxCell id="col-client" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="&lt;u&gt;:Client&lt;/u&gt;" vertex="1">
+          <mxGeometry height="66" width="36" x="1212" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="obj-statie" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="&lt;u&gt;:Statie&lt;/u&gt;" vertex="1">
+          <mxGeometry height="50" width="150" x="120" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="obj-tiptren" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="&lt;u&gt;:TipTren&lt;/u&gt;" vertex="1">
+          <mxGeometry height="50" width="150" x="120" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="obj-tren" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="&lt;u&gt;:Tren&lt;/u&gt;" vertex="1">
+          <mxGeometry height="50" width="150" x="120" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="obj-vagon" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="&lt;u&gt;:Vagon&lt;/u&gt;" vertex="1">
+          <mxGeometry height="50" width="150" x="120" y="930" as="geometry" />
+        </mxCell>
+        <mxCell id="obj-loc" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="&lt;u&gt;:Loc&lt;/u&gt;" vertex="1">
+          <mxGeometry height="50" width="150" x="120" y="1120" as="geometry" />
+        </mxCell>
+        <mxCell id="obj-oprire" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="&lt;u&gt;:Oprire&lt;/u&gt;" vertex="1">
+          <mxGeometry height="50" width="150" x="560" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="obj-ruta" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="&lt;u&gt;:Ruta&lt;/u&gt;" vertex="1">
+          <mxGeometry height="50" width="150" x="560" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="obj-cursa" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="&lt;u&gt;:Cursa&lt;/u&gt;" vertex="1">
+          <mxGeometry height="50" width="150" x="560" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="obj-predictie" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="&lt;u&gt;:PredictieAglomerare&lt;/u&gt;" vertex="1">
+          <mxGeometry height="50" width="190" x="540" y="1010" as="geometry" />
+        </mxCell>
+        <mxCell id="obj-ctrl" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="&lt;u&gt;:ControllerPrincipal&lt;/u&gt;" vertex="1">
+          <mxGeometry height="50" width="180" x="1140" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="obj-bilet" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="&lt;u&gt;:Bilet&lt;/u&gt;" vertex="1">
+          <mxGeometry height="50" width="150" x="1730" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="obj-reducere" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=1.5;fontStyle=1;fontSize=12;" value="&lt;u&gt;:Reducere&lt;/u&gt;" vertex="1">
+          <mxGeometry height="50" width="150" x="1730" y="740" as="geometry" />
+        </mxCell>
+        <mxCell id="lnk-client-ctrl" edge="1" parent="1" source="col-client" style="endArrow=none;html=1;rounded=0;strokeWidth=1.5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="obj-ctrl" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lnk-ctrl-ruta" edge="1" parent="1" source="obj-ctrl" style="endArrow=none;html=1;rounded=0;strokeWidth=1.5;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="obj-ruta" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lnk-ctrl-bilet" edge="1" parent="1" source="obj-ctrl" style="endArrow=none;html=1;rounded=0;strokeWidth=1.5;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="obj-bilet" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lnk-bilet-self" edge="1" parent="1" source="obj-bilet" style="endArrow=none;html=1;rounded=1;strokeWidth=1.5;exitX=0.3;exitY=0;exitDx=0;exitDy=0;entryX=0.7;entryY=0;entryDx=0;entryDy=0;" target="obj-bilet" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1775" y="392" />
+              <mxPoint x="1835" y="392" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lnk-bilet-reducere" edge="1" parent="1" source="obj-bilet" style="endArrow=none;html=1;rounded=0;strokeWidth=1.5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="obj-reducere" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lnk-ruta-oprire" edge="1" parent="1" source="obj-ruta" style="endArrow=none;html=1;rounded=0;strokeWidth=1.5;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="obj-oprire" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lnk-oprire-statie" edge="1" parent="1" source="obj-oprire" style="endArrow=none;html=1;rounded=0;strokeWidth=1.5;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="obj-statie" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lnk-ruta-cursa" edge="1" parent="1" source="obj-ruta" style="endArrow=none;html=1;rounded=0;strokeWidth=1.5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="obj-cursa" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lnk-cursa-predictie" edge="1" parent="1" source="obj-cursa" style="endArrow=none;html=1;rounded=0;strokeWidth=1.5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="obj-predictie" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lnk-cursa-tren" edge="1" parent="1" source="obj-cursa" style="endArrow=none;html=1;rounded=0;strokeWidth=1.5;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="obj-tren" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lnk-tren-tiptren" edge="1" parent="1" source="obj-tren" style="endArrow=none;html=1;rounded=0;strokeWidth=1.5;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="obj-tiptren" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lnk-tren-vagon" edge="1" parent="1" source="obj-tren" style="endArrow=none;html=1;rounded=0;strokeWidth=1.5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="obj-vagon" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="lnk-vagon-loc" edge="1" parent="1" source="obj-vagon" style="endArrow=none;html=1;rounded=0;strokeWidth=1.5;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="obj-loc" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-client-ctrl-down" edge="1" parent="1" style="endArrow=classic;html=1;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1246" y="170" as="sourcePoint" />
+            <mxPoint x="1246" y="330" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-client-ctrl-down" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;spacing=2;" value="cautaCurse(statieUrcare, statieCoborare, data)&lt;br&gt;selecteazaCursa(idCursa)&lt;br&gt;cumparaBilet(idCursa, idLoc, idReducere)&lt;br&gt;&lt;font color=&quot;#B91C1C&quot;&gt;&lt;b&gt;anuleazaBilet(idBilet)&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="300" x="1256" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-ctrl-client-up" edge="1" parent="1" style="endArrow=open;dashed=1;html=1;strokeWidth=1.3;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1214" y="330" as="sourcePoint" />
+            <mxPoint x="1214" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-ctrl-client-up" parent="1" style="text;html=1;whiteSpace=wrap;align=right;verticalAlign=middle;fontSize=11;spacing=2;" value="afiseazaCurse(curse, orar, nivelAglomerare)&lt;br&gt;afiseazaLocuriLibere(listaLocuri)&lt;br&gt;afiseazaBilet(bilet, pretPlatit)&lt;br&gt;&lt;font color=&quot;#B91C1C&quot;&gt;afiseazaConfirmareAnulare(status=&quot;anulat&quot;)&lt;/font&gt;" vertex="1">
+          <mxGeometry height="130" width="300" x="905" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-ctrl-ruta-left" edge="1" parent="1" style="endArrow=classic;html=1;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1095" y="450" as="sourcePoint" />
+            <mxPoint x="755" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-ctrl-ruta-top" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=bottom;fontSize=11;" value="1: valideazaRuta(statieUrcare, statieCoborare)&lt;br&gt;2: getLocuriLibere(idCursa, urcare, coborare)&lt;br&gt;&lt;font color=&quot;#B91C1C&quot;&gt;&lt;b&gt;5: [bilet anulat] elibereazaLoc(idCursa, idLoc)&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="74" width="370" x="740" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-ruta-ctrl-right" edge="1" parent="1" style="endArrow=open;dashed=1;html=1;strokeWidth=1.3;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="755" y="480" as="sourcePoint" />
+            <mxPoint x="1095" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-ruta-ctrl-bot" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=top;fontSize=11;" value="listaCurse, orar&lt;br&gt;listaLocuri, distantaKm, coeficientPret, clasa&lt;br&gt;&lt;font color=&quot;#B91C1C&quot;&gt;confirmareEliberare()&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="370" x="740" y="486" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-ruta-oprire-up" edge="1" parent="1" style="endArrow=classic;html=1;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="652" y="385" as="sourcePoint" />
+            <mxPoint x="652" y="215" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-ruta-oprire-right" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;" value="1.1: getOpriri(urcare, coborare)" vertex="1">
+          <mxGeometry height="34" width="210" x="660" y="283" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-oprire-ruta-down" edge="1" parent="1" style="endArrow=open;dashed=1;html=1;strokeWidth=1.3;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="618" y="215" as="sourcePoint" />
+            <mxPoint x="618" y="385" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-oprire-ruta-left" parent="1" style="text;html=1;whiteSpace=wrap;align=right;verticalAlign=middle;fontSize=11;" value="opriri, distantaKm" vertex="1">
+          <mxGeometry height="34" width="198" x="410" y="283" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-oprire-statie-left" edge="1" parent="1" style="endArrow=classic;html=1;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="515" y="130" as="sourcePoint" />
+            <mxPoint x="315" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-oprire-statie-top" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=bottom;fontSize=11;" value="1.1.1: *[oprire in opriri] verificaStatieActiva()" vertex="1">
+          <mxGeometry height="34" width="300" x="265" y="92" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-statie-oprire-right" edge="1" parent="1" style="endArrow=open;dashed=1;html=1;strokeWidth=1.3;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="315" y="160" as="sourcePoint" />
+            <mxPoint x="515" y="160" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-statie-oprire-bot" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=top;fontSize=11;" value="ok (ordineUrcare &amp;lt; ordineCoborare)" vertex="1">
+          <mxGeometry height="30" width="300" x="265" y="166" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-ruta-cursa-down" edge="1" parent="1" style="endArrow=classic;html=1;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="652" y="575" as="sourcePoint" />
+            <mxPoint x="652" y="705" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-ruta-cursa-right" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;" value="1.2: [rută activă] getCurse(data, status != &quot;anulata&quot;)&lt;br&gt;2.1: getLocuriLibere(urcare, coborare)&lt;br&gt;&lt;font color=&quot;#B91C1C&quot;&gt;&lt;b&gt;5.1: actualizeazaLocDisponibil(idLoc)&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="340" x="662" y="595" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-cursa-ruta-up" edge="1" parent="1" style="endArrow=open;dashed=1;html=1;strokeWidth=1.3;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="618" y="705" as="sourcePoint" />
+            <mxPoint x="618" y="575" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-cursa-ruta-left" parent="1" style="text;html=1;whiteSpace=wrap;align=right;verticalAlign=middle;fontSize=11;" value="curse, oraPlecare&lt;br&gt;locuriLibere, coeficientPret, clasa&lt;br&gt;&lt;font color=&quot;#B91C1C&quot;&gt;confirmare()&lt;/font&gt;" vertex="1">
+          <mxGeometry height="80" width="240" x="370" y="595" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-cursa-pred-down" edge="1" parent="1" style="endArrow=classic;html=1;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="652" y="830" as="sourcePoint" />
+            <mxPoint x="652" y="975" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-cursa-pred-right" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;" value="1.2.1: getNivelAglomerare()&lt;br&gt;&lt;font color=&quot;#B91C1C&quot;&gt;&lt;b&gt;5.1.1: recalculeazaGradOcupare()&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="44" width="240" x="662" y="880" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-pred-cursa-up" edge="1" parent="1" style="endArrow=open;dashed=1;html=1;strokeWidth=1.3;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="618" y="975" as="sourcePoint" />
+            <mxPoint x="618" y="830" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-pred-cursa-left" parent="1" style="text;html=1;whiteSpace=wrap;align=right;verticalAlign=middle;fontSize=11;" value="gradOcupare, nivel" vertex="1">
+          <mxGeometry height="34" width="165" x="445" y="885" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-cursa-tren-left" edge="1" parent="1" style="endArrow=classic;html=1;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="515" y="750" as="sourcePoint" />
+            <mxPoint x="315" y="750" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-cursa-tren-top" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=bottom;fontSize=11;" value="2.1.1: getVagoane()" vertex="1">
+          <mxGeometry height="30" width="240" x="295" y="714" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-tren-cursa-right" edge="1" parent="1" style="endArrow=open;dashed=1;html=1;strokeWidth=1.3;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="315" y="780" as="sourcePoint" />
+            <mxPoint x="515" y="780" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-tren-cursa-bot" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=top;fontSize=11;" value="locuriLibere, coeficientPret, clasa" vertex="1">
+          <mxGeometry height="30" width="260" x="285" y="786" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-tren-tiptren-up" edge="1" parent="1" style="endArrow=classic;html=1;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="212" y="690" as="sourcePoint" />
+            <mxPoint x="212" y="535" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-tren-tiptren-right" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;" value="2.1.1.2: getCoeficientPret()" vertex="1">
+          <mxGeometry height="30" width="170" x="220" y="595" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-tiptren-tren-down" edge="1" parent="1" style="endArrow=open;dashed=1;html=1;strokeWidth=1.3;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="178" y="535" as="sourcePoint" />
+            <mxPoint x="178" y="690" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-tiptren-tren-left" parent="1" style="text;html=1;whiteSpace=wrap;align=right;verticalAlign=middle;fontSize=11;" value="coeficientPret" vertex="1">
+          <mxGeometry height="30" width="155" x="15" y="595" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-tren-vagon-down" edge="1" parent="1" style="endArrow=classic;html=1;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="212" y="810" as="sourcePoint" />
+            <mxPoint x="212" y="908" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-tren-vagon-right" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;" value="2.1.1.1: *[vagon in vagoane]&lt;br&gt;getLocuri()" vertex="1">
+          <mxGeometry height="38" width="195" x="222" y="842" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-vagon-tren-up" edge="1" parent="1" style="endArrow=open;dashed=1;html=1;strokeWidth=1.3;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="178" y="908" as="sourcePoint" />
+            <mxPoint x="178" y="810" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-vagon-tren-left" parent="1" style="text;html=1;whiteSpace=wrap;align=right;verticalAlign=middle;fontSize=11;" value="locuriLibere, clasa" vertex="1">
+          <mxGeometry height="38" width="155" x="15" y="842" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-vagon-loc-down" edge="1" parent="1" style="endArrow=classic;html=1;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="212" y="1000" as="sourcePoint" />
+            <mxPoint x="212" y="1098" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-vagon-loc-right" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;" value="2.1.1.1.1: *[loc in locuri]&lt;br&gt;esteLiber(idCursa, urcare, coborare)" vertex="1">
+          <mxGeometry height="40" width="250" x="222" y="1030" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-loc-vagon-up" edge="1" parent="1" style="endArrow=open;dashed=1;html=1;strokeWidth=1.3;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="178" y="1098" as="sourcePoint" />
+            <mxPoint x="178" y="1000" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-loc-vagon-left" parent="1" style="text;html=1;whiteSpace=wrap;align=right;verticalAlign=middle;fontSize=11;" value="liber" vertex="1">
+          <mxGeometry height="40" width="160" x="10" y="1030" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-ctrl-bilet-right" edge="1" parent="1" style="endArrow=classic;html=1;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1365" y="450" as="sourcePoint" />
+            <mxPoint x="1685" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-ctrl-bilet-top" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=bottom;fontSize=11;" value="«create» 3: b := Bilet(client, cursa, loc, urcare, coborare)&lt;br&gt;&lt;font color=&quot;#B91C1C&quot;&gt;&lt;b&gt;4: [timpCurent &amp;lt; oraPlecare &amp;amp;&amp;amp; status == &quot;valid&quot;] anuleaza()&lt;/b&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="54" width="390" x="1330" y="388" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-bilet-ctrl-left" edge="1" parent="1" style="endArrow=open;dashed=1;html=1;strokeWidth=1.3;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1685" y="480" as="sourcePoint" />
+            <mxPoint x="1365" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-bilet-ctrl-bot" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=top;fontSize=11;" value="b, pretPlatit, status = &quot;valid&quot;&lt;br&gt;&lt;font color=&quot;#B91C1C&quot;&gt;status = &quot;anulat&quot;, idCursa, idLoc&lt;/font&gt;" vertex="1">
+          <mxGeometry height="44" width="370" x="1340" y="486" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-bilet-self" edge="1" parent="1" style="endArrow=classic;html=1;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1778" y="380" as="sourcePoint" />
+            <mxPoint x="1832" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-bilet-self" parent="1" style="text;html=1;whiteSpace=wrap;align=center;verticalAlign=bottom;fontSize=11;" value="3.1: pretBaza := calculeazaPret(&lt;br&gt;distantaKm, coeficientPret, clasa)" vertex="1">
+          <mxGeometry height="44" width="310" x="1645" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-bilet-red-down" edge="1" parent="1" style="endArrow=classic;html=1;strokeWidth=1.5;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1788" y="545" as="sourcePoint" />
+            <mxPoint x="1788" y="695" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-bilet-red-left" parent="1" style="text;html=1;whiteSpace=wrap;align=right;verticalAlign=middle;fontSize=11;" value="3.2: [are reducere]&lt;br&gt;pretPlatit := aplicaReducere(pretBaza)" vertex="1">
+          <mxGeometry height="44" width="278" x="1500" y="598" as="geometry" />
+        </mxCell>
+        <mxCell id="arr-red-bilet-up" edge="1" parent="1" style="endArrow=open;dashed=1;html=1;strokeWidth=1.3;" value="">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1822" y="695" as="sourcePoint" />
+            <mxPoint x="1822" y="545" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="msg-red-bilet-right" parent="1" style="text;html=1;whiteSpace=wrap;align=left;verticalAlign=middle;fontSize=11;" value="pretPlatit" vertex="1">
+          <mxGeometry height="44" width="135" x="1830" y="598" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
